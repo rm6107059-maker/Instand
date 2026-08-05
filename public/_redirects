@@ -1,0 +1,4 @@
+# SPA fallback — prevents 404s on refresh for client-side routed pages like
+# /login, /signup, /chat/:id. Netlify edge function routes declared in
+# netlify.toml are matched before this file is consulted, so they still work.
+/*  /index.html  200
